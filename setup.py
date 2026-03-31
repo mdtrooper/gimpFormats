@@ -54,7 +54,9 @@ def cmdline(args:typing.Iterable[str])->int:
             name:[]
         },
         distclass=BinaryDistribution,
-        install_requires=[], # add dependencies from pypi
+        install_requires=[
+            "Pillow"
+        ], # add dependencies from pypi
         dependency_links=[], # add dependency urls (not in pypi)
         )
 
